@@ -1,0 +1,1 @@
+Dal menù _Segreteria tecnica_ è possibile gestire i componenti della segreteria tecnica, ovvero tutti quegli utenti che, una volta che accederanno all'applicativo, potranno selezionare il ruolo _Segreteria tecnica_ dal menù a tendina mostrato nella landing page.
